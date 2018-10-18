@@ -1,0 +1,1 @@
+MAD-HYPE v0.1.0 written by Patrick V. Holec & Joseph Berleant
