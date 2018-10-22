@@ -2,7 +2,10 @@
 Once installed, MAD-HYPE can be used by importing the package `madhype`. The following script simulates sequencing data for a randomly generated T cell population and analyzes it using both MAD-HYPE and ALPHABETR:
 
 ```
-## MAD-HYPE/examples/example1.py
+## Modified from MAD-HYPE/examples/example1.py
+
+import matplotlib
+matplotlib.use('Agg')
 
 # Import MAD-HYPE package
 import madhype
@@ -11,15 +14,21 @@ import madhype
 solvers = ['madhype', 'alphabetr']
 solver_options = [{}, {}] # don't change default parameters
 
-# Run MAD-HYPE with default parameters
-results = madhype.simulate_run(solvers, solver_options)
+# Set up parameters that apply to all solvers/simulations
+general_options = {
+        'cpw':(250,),
+        'num_wells':(96,)
+        }
+
+# Run MAD-HYPE and ALPHABETR
+data,results = madhype.simulate_run(solvers, solver_options, **general_options)
 
 # Print out results
 for solver, result in zip(solvers, results):
-  print "{} Results:".format(solver)
-  print "  Total # Cells:", result['total']
-  print "  Chain pairs identified:", result['positives']
-  print "  Chain pairs not identified:", result['negatives']
+    print "{} Results:".format(solver)
+    print "  Total # Cells:", result['total']
+    print "  Chain pairs identified:", result['positives']
+    print "  Chain pairs not identified:", result['negatives']
 ```
 
 ## Running MAD-HYPE on existing sequencing data
@@ -51,10 +60,10 @@ results = madhype.run(sequencing_data, solvers, solver_options)
 
 # Print out results
 for solver, result in zip(solvers, results):
-  print "{} Results:".format(solver)
-  print "  Total # Cells:", result['total']
-  print "  Chain pairs identified:", result['positives']
-  print "  Chain pairs not identified:", result['negatives']
+    print "{} Results:".format(solver)
+    print "  Total # Cells:", result['total']
+    print "  Chain pairs identified:", result['positives']
+    print "  Chain pairs not identified:", result['negatives']
 ```
 
 ## Using MAD-HYPE to generate simulated cell populations and sequencing data

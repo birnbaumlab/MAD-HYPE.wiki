@@ -31,9 +31,9 @@ Additional Options:
   * `fdr`: float
     * False detection rate (FDR) threshold for filtering chain pairs.
   * `prior_alpha`: float
-    * Constant for the power-law cell frequency distribution ***TODO ADD FORMULA***
+    * Power-law constant for the prior distribution on cell frequency.
   * `prior_match`: float
-    * Prior probability for a random &alpha; and &beta; pair to be a true chain pair. ***TODO CHECK THIS IS CORRECT***
+    * Prior probability for a random &alpha; and &beta; pair to be a true chain pair.
   * `silent`: boolean
     * Suppress output to stdout during analysis.
 

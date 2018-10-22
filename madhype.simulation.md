@@ -42,7 +42,7 @@ Additional Options:
     * Specify the probability of a cell containing two &beta; chains.
   * `cell_freq_distro`: 'power-law' or 'constant'
     * If 'constant', all cells have the same frequency (`1./num_cells`).
-    * If 'power-law', cells are assigned frequencies from a list of floats following the power-law relation ***TODO***
+    * If 'power-law', cells are assigned frequencies from a list of floats following a power-law relation
   * `cell_freq_constant`: float
     * Shape parameter for power-law frequency distribution. See `cell_freq_distro` above.
   * `cell_freq_max`: float
@@ -58,14 +58,14 @@ This function generates simulated sequencing data given the supplied list of cel
 Inputs:
   * `cells`: list of cells
     * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for how cells are represented.
-  * `cell_frequencies: list of float
+  * `cell_frequencies`: list of float
     * Describes the frequency of each cell in the same order as `cells`. Should sum to approximately 1.0.
   * `seed = None`: int or `None`
     * optional seed used to generate random numbers
 
 Outputs:
   * `sequencing_data`: dict
-    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for a full description of how to structure sequencing data
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for a full description of sequencing data is structured
 
 Additional Options:
 

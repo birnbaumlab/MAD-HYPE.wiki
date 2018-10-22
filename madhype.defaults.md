@@ -16,21 +16,50 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'cell_freq_distro'` (default: `'power-law'`): distribution of cell frequencies ('power-law' or 'constant')
       * `'cell_freq_constant'` (default: `1.0`): power-law distribution shape parameter
       * `'cell_freq_max'` (default: `0.01`): power-law distribution scale parameter
-    * Output and post-processing
+    * General postprocessing ***TODO***
+      * `'visual'`:
+      * `'plot_auroc'`:
+      * `'plot_frequency_estimation'`:
+      * `'plot_repertoire'`:
+    * Visual postprocessing settings ***TODO***
+      * `'title'`:
+      * `'legend'`:
+      * `'save'`:
+      * `'savename'`:
+      * `'display'`:
+      * `'hold'`:
+      * `'ax'`:
+      * `'fig'`:
+      * `'figsize'`:
+    * Other postprocessing settings ***TODO***
+      * `'compare'`:
+      * `'plot_comparison'`:
+      * `'max_pairs'`:
+      * `'fdr'`:
+      * `'reference'`:
+      * `'fdr_plot'`:
+      * `'pos_color'`:
+      * `'neg_color'`:
+      * `'legend'`:
+      * `'visual_block'`:
+    * Miscellaneous
       * `'silent'` (default: `False`): suppress messages to stdout
-      * `'visual'` (default: `True`): ***TODO***
-      * `'compare'` (default: `False`): ***TODO***
 
   * `madhype_options`: options specific to the MAD-HYPE solver
     * `'threshold'` (default: `0.1`): probability threshold for accepting a chain pair
     * `'fdr'` (default: `0.01`): false detection rate threshold for accepting a chain pair
     * `'prior_alpha'` (default: `1.0`): ***TODO***
     * `'prior_match'` (default: `1.0`): ***TODO***
+    * `'num_cores'` (default: `0`): number of cores to use (0 indicates all available cores, `None` turns off multiprocessing)
+
     * `'silent'` (default: `False`): suppress messages to stdout
 
   * `alphabetr_options`: options specific to the ALPHABETR solver
     * `'iters'` (default: `100`): number of well subsamples to perform
     * `'pair_threshold'` (default: `0.9`): cutoff for accepting a potential chain pair
+    * `'dual_clones'` (default: `False`): run procedure for identifying dual clones
+    * `'estimate_frequencies'` (default: `True`): estimate clonal frequencies
+    * `'num_cores'` (default: `0`): number of cores to use (0 indicates all available cores, `None` turns off multiprocessing)
     * `'silent'` (default: `False`): suppress messages to stdout
 
 ## Additional information
