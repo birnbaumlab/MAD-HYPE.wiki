@@ -27,7 +27,7 @@ MAD-HYPE is structured so that the most commonly used functions are available fr
     * `alphabetr_solve()`: analyzes the given sequencing data using ALPHABETR
   * [`postprocessing`](https://github.com/OhEvolve/MAD-HYPE/wiki/madhype.postprocessing): provides functions for analyzing the results of applying MAD-HYPE and ALPHABETR
     * TODO: describe available postprocessing functions
-  * [`defaults.py`](https://github.com/OhEvolve/MAD-HYPE/wiki/madhype.defaults): specifies default options for running MAD-HYPE and ALPHABETR
+  * [`defaults`](https://github.com/OhEvolve/MAD-HYPE/wiki/madhype.defaults): specifies default options for running MAD-HYPE and ALPHABETR
 
 ## Run-time Options
 
