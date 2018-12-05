@@ -29,13 +29,65 @@ Inputs:
   * `**kwargs`:
     * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
 
+Outputs:
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
+
+## All the following arguments 
 
 ### `madhype.postprocessing.plots.plot_auroc(cresults, **kwargs)`
 
 Creates an auROC curve plot for submitted data.
 
 Inputs:
-  * `cresults`: a list, representing compiled results, matching the form of the postprocessing results function.
-    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured.
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
+
+Additional Options:
+  * `fs`: int, font size
+     * default: 18
+  * `linewidth`: int, width of line trace
+     * default: 5
+  * `figsize`: tuple of ints, height by width 
+     * default: (8,7)
+Outputs:
+  * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
+    * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
+
+
+Additional Options:
+  * `threshold`: float
+
+### `madhype.postprocessing.plots.plot_repertoire(cresults, **kwargs)`
+
+Creates an auROC curve plot for submitted data.
+
+Inputs:
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
+  * `**kwargs`:
+    * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
+
+
+
+### `madhype.postprocessing.plots.plot_comparison(cresults, **kwargs)`
+
+Creates an auROC curve plot for submitted data.
+
+Inputs:
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
+  * `**kwargs`:
+    * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
+
+
+
+### `madhype.postprocessing.plots.plot_frequency_estimation(cresults, **kwargs)`
+
+Creates an auROC curve plot for submitted data.
+
+Inputs:
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
   * `**kwargs`:
     * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
