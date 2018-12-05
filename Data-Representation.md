@@ -9,9 +9,10 @@ Sequencing data is represented as a `dict` that must, at a minimum, have the fol
   * `'options'`: a `dict` with options used to generate the sequencing data. Required key-value pairs are:
     * `'num_wells'`: a tuple of the number of wells in each partition; for example, if all wells have the same number of cells (i.e. 1 partition), this should be a 1-tuple with the total number of wells. If only a single partition is used, an `int` may be given.
     * `'cpw'`: a tuple of the number of cells per well in each partition. Its length should match that of `data['options']['num_wells']`. If only a single partition is used, an `int` may be given.
-  * `'cells'` (optional): a list of cells in the format described below in "Cell Representation"
+  * `'cells'` (optional): a list of cell data
+    * Each list item is a list `[cell, frequency]`, where `cell` is in the format described below in "Cell Representation" and `frequency` is a `float` between 0 and 1.
     * If included, this is used by some post-processing scripts to compute performance of the analysis, such as the number of correct and incorrect predicted chain pairs and the fraction of true chain pairs that were predicted.
-  * `'pairs'` (optional): a list of chain pairs, in tuples of the form `(alpha_id, beta_id)`
+  * `'pairs'` (optional): a list in the same format as `'cells'` (above), except containing chain pairs in tuples of the form `((alpha_id,), (beta_id,))`, rather than cells
     * This should be included if `'cells'` (above) is included.
 
 Note that the &alpha; and &beta; chain IDs may be any hashable object (e.g. int, string). Overlap is allowed between &alpha; chain IDs and &beta; chain IDs.
