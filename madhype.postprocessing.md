@@ -146,7 +146,7 @@ Additional Options:
   * `linewidth`: int, width of line trace
      * default: 3
   * `colorbar`: bool, flag for colorbar display
-     * default: False
+     * default: True
   * `xlim`: tuple of floats or False, specify plot xlim boundaries or allow auto-adjust
      * default: False
   * `ylim`: tuple of floats or False, specify plot ylim boundaries or allow auto-adjust
