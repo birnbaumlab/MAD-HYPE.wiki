@@ -33,9 +33,19 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
     * Other postprocessing settings
       * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
       * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
-      * `'fdr_plot'`: (default 0.01): line plotted on auROC plot representing a specific FDR
-      * `'pos_color'`: (default: 'black'): color of correct clonal matches on repertoire plot
-      * `'neg_color'`: (default: 'white'): color of correct clonal matches on repertoire plot
+    * Plot-specific postprocessing settings
+      * `'fs'`: (default: 18): font size, where applicable
+      * `'linewidth'`: (default: 5): line width, where applicable
+      * `'fdr_plot'`: (default: 0.01): line plotted on auROC plot representing a specific FDR
+      * `'pos_color'`: (default: 'black'): color of correct clonal matches on comparison & repertoire plot
+      * `'mixed1_color'`: (default: 'black'): color of correct clonal matches by only first method on comparison plot
+      * `'mixed2_color'`: (default: 'black'): color of correct clonal matches by only second method on comparison plot
+      * `'neg_color'`: (default: 'white'): color of incorrect clonal matches on comparison & repertoire plot
+      * `'analysis'`: (default: ('MAD-HYPE','ALPHABETR')): labels of each method used in comparison plot
+      * `'colorbar'`: (default: True): allows colorbar display for frequency estimation plot
+      * `'xlim'`: (default: False): specify plot xlim boundaries or allow auto-adjust for frequency estimation plot
+      * `'ylim'`: (default: False): specify plot ylim boundaries or allow auto-adjust for frequency estimation plot
+
 
     * Miscellaneous
       * `'silent'` (default: `False`): suppress messages to stdout
