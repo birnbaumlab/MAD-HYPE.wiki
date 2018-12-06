@@ -27,16 +27,14 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'legend'`: (default: True): allows display of legend on plot
       * `'save'`: (default: False): allows save of each plotted figure
       * `'savename'`: (default: img_{}.png): controls save filename, if "{}" are present in str, these characters will be auto-populated with the lowest integer that produces a unique filename
-      * `'ax'`: (default: None): pass 
-      * `'fig'`:
-      * `'figsize'`:
-    * Other postprocessing settings ***TODO***
-      * `'compare'`:
-      * `'max_pairs'`:
-      * `'fdr'`:
-      * `'reference'`:
-      * `'fdr_plot'`:
-      * `'pos_color'`:
+      * `'ax'`: (default: None): a handle for a specific matplotlib.axes object to be plotted on  
+      * `'fig'`: (default: None): a handle for a specific matplotlib.figure object to be plotted on 
+      * `'figsize'`: (default: (8,6)): a tuple declaring figure width and height
+    * Other postprocessing settings
+      * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
+      * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
+      * `'fdr_plot'`: (default 0.01): line plotted on auROC plot representing a specific FDR
+      * `'pos_color'`: (default: 'black'): line plot
       * `'neg_color'`:
       * `'legend'`:
       * `'visual_block'`:
