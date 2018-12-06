@@ -34,10 +34,9 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
       * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
       * `'fdr_plot'`: (default 0.01): line plotted on auROC plot representing a specific FDR
-      * `'pos_color'`: (default: 'black'): line plot
-      * `'neg_color'`:
-      * `'legend'`:
-      * `'visual_block'`:
+      * `'pos_color'`: (default: 'black'): color of correct clonal matches on repertoire plot
+      * `'neg_color'`: (default: 'white'): color of correct clonal matches on repertoire plot
+
     * Miscellaneous
       * `'silent'` (default: `False`): suppress messages to stdout
 
