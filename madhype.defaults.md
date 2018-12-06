@@ -44,8 +44,8 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
   * `madhype_options`: options specific to the MAD-HYPE solver
     * `'threshold'` (default: `0.1`): probability threshold for accepting a chain pair
     * `'fdr'` (default: `0.01`): false detection rate threshold for accepting a chain pair
-    * `'prior_alpha'` (default: `1.0`): ***TODO***
-    * `'prior_match'` (default: `1.0`): ***TODO***
+    * `'prior_alpha'` (default: `2.0`): power-law constant for prior on clonal frequency
+    * `'prior_match'` (default: `None`): prior probability that two chain pairs are a correct match
     * `'num_cores'` (default: `0`): number of cores to use (0 indicates all available cores, `None` turns off multiprocessing)
 
     * `'silent'` (default: `False`): suppress messages to stdout
