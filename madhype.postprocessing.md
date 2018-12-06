@@ -11,7 +11,7 @@
   * `madhype.postprocessing.plots.plot_comparison(cresults, **kwargs)`: compares two analyses of same data on single repertoire plot
   * `madhype.postprocessing.plots.plot_frequency_estimation(cresults, **kwargs)`: displays comparison of predicted and actual clonal frequencies
 
-
+***
 
 ### `madhype.postprocessing.postprocessing.analyze_results(results, data, **kwargs)`
 
@@ -33,7 +33,9 @@ Outputs:
   * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
     * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
 
-# All the following functions have the following common set of additional arguments that can be passed in `kwargs`: #
+***
+
+#### All the following functions have the following common set of additional arguments that can be passed in `kwargs`: #
    * `title`: int, font size
      * default: 18
   * `legend`: bool, flag for displaying legend
@@ -49,6 +51,7 @@ Outputs:
   * `figsize`: tuple of ints, height by width 
      * default: (8,7)
 
+***
 
 ### `madhype.postprocessing.plots.plot_auroc(cresults, **kwargs)`
 
@@ -71,6 +74,33 @@ Outputs:
   * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
     * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
 
+***
+
+### `madhype.postprocessing.plots.plot_repertoire(cresults, **kwargs)`
+
+Plots the clones identified in an analysis, arranged by clonal frequency, in a color corresponding to successful identification at an FDR given during post-processing.
+
+Inputs:
+  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
+    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
+  * `**kwargs`:
+    * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
+
+Additional Options:
+  * `fs`: int, font size
+     * default: 18
+  * `linewidth`: int, width of line trace
+     * default: 5
+  * `pos_color`: str or tuple, name of matplotlib.colors or RGB tuple, used for plotting clones successfully identified at FDR cutoff
+     * default: 'black'
+  * `neg_color`: str or tuple, name of matplotlib.colors or RGB tuple, used for plotting clones not successfully identified at FDR cutoff
+     * default: 'white'
+
+Outputs:
+  * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
+    * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
+
+***
 
 ### `madhype.postprocessing.plots.plot_comparison(cresults, **kwargs)`
 
@@ -98,6 +128,7 @@ Outputs:
   * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
     * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
 
+***
 
 ### `madhype.postprocessing.plots.plot_frequency_estimation(cresults, **kwargs)`
 
@@ -125,27 +156,4 @@ Outputs:
   * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
     * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
 
-
-### `madhype.postprocessing.plots.plot_repertoire(cresults, **kwargs)`
-
-Plots the clones identified in an analysis, arranged by clonal frequency, in a color corresponding to successful identification at an FDR given during post-processing.
-
-Inputs:
-  * `cresults`: a list of dictionaries, representing compiled results from simulated samples.
-    * See [Data Representation](https://github.com/OhEvolve/MAD-HYPE/wiki/Data-Representation) for details on how sequencing data should be structured (_Postprocesing Results_).
-  * `**kwargs`:
-    * All key-value pairs of `defaults.madhype_options` can be included here to alter their default values. A full description of these options is listed below under "Additional Options".
-
-Additional Options:
-  * `fs`: int, font size
-     * default: 18
-  * `linewidth`: int, width of line trace
-     * default: 5
-  * `pos_color`: str or tuple, name of matplotlib.colors or RGB tuple, used for plotting clones successfully identified at FDR cutoff
-     * default: 'black'
-  * `neg_color`: str or tuple, name of matplotlib.colors or RGB tuple, used for plotting clones not successfully identified at FDR cutoff
-     * default: 'white'
-
-Outputs:
-  * Figure saved under filename defined in **kwargs, defaulting to "img_{}.png"
-    * If "{}" characters are included in filename, these characters will be replaced with the lowest integer that does not result in an existing file being overwritten.
+***
