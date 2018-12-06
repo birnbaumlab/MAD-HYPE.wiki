@@ -16,24 +16,22 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'cell_freq_distro'` (default: `'power-law'`): distribution of cell frequencies ('power-law' or 'constant')
       * `'cell_freq_constant'` (default: `1.0`): power-law distribution shape parameter
       * `'cell_freq_max'` (default: `0.01`): power-law distribution scale parameter
-    * General postprocessing ***TODO***
-      * `'visual'`:
-      * `'plot_auroc'`:
-      * `'plot_frequency_estimation'`:
-      * `'plot_repertoire'`:
-    * Visual postprocessing settings ***TODO***
-      * `'title'`:
-      * `'legend'`:
-      * `'save'`:
-      * `'savename'`:
-      * `'display'`:
-      * `'hold'`:
-      * `'ax'`:
+    * General postprocessing
+      * `'visual'`: (default: True): allows plots to be generated after analysis
+      * `'plot_auroc'`: (default: False): allows creation of auROC plot if True or a dictionary of keyword arguments
+      * `'plot_repertoire'`: (default: False): allows creation of repertoire coverage plot if True or a dictionary of keyword arguments
+      * `'plot_comparison'`: (default: False): allows creation of analysis comparison plot if True or a dictionary of keyword arguments
+      * `'plot_frequency_estimation'`: (default: False): allows creation of clonal frequency estimation plot if True or a dictionary of keyword arguments
+    * Visual postprocessing settings
+      * `'title'`: (default: True): allows display of title on plot
+      * `'legend'`: (default: True): allows display of legend on plot
+      * `'save'`: (default: False): allows save of each plotted figure
+      * `'savename'`: (default: img_{}.png): controls save filename, if "{}" are present in str, these characters will be auto-populated with the lowest integer that produces a unique filename
+      * `'ax'`: (default: None): pass 
       * `'fig'`:
       * `'figsize'`:
     * Other postprocessing settings ***TODO***
       * `'compare'`:
-      * `'plot_comparison'`:
       * `'max_pairs'`:
       * `'fdr'`:
       * `'reference'`:
