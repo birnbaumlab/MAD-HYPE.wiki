@@ -32,6 +32,7 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'figsize'`: (default: (8,6)): a tuple declaring figure width and height
     * Other postprocessing settings
       * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
+      * `'max_pairs'`: (default: 100000): maximum number of chain pairs accepted by the postprocessing functions; if the solver returns more than this value, low-scoring chain pairs are removed so that only this number of chain pairs are processed
       * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
     * Plot-specific postprocessing settings
       * `'fs'`: (default: 18): font size, where applicable
