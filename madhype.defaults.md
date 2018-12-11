@@ -22,7 +22,7 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'plot_repertoire'`: (default: False): allows creation of repertoire coverage plot if True or a dictionary of keyword arguments
       * `'plot_comparison'`: (default: False): allows creation of analysis comparison plot if True or a dictionary of keyword arguments
       * `'plot_frequency_estimation'`: (default: False): allows creation of clonal frequency estimation plot if True or a dictionary of keyword arguments
-    * Visual postprocessing settings
+    * Plotting postprocessing settings
       * `'title'`: (default: True): allows display of title on plot
       * `'legend'`: (default: True): allows display of legend on plot
       * `'save'`: (default: False): allows save of each plotted figure
@@ -30,11 +30,6 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'ax'`: (default: None): a handle for a specific matplotlib.axes object to be plotted on  
       * `'fig'`: (default: None): a handle for a specific matplotlib.figure object to be plotted on 
       * `'figsize'`: (default: (8,6)): a tuple declaring figure width and height
-    * Other postprocessing settings
-      * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
-      * `'max_pairs'`: (default: 100000): maximum number of chain pairs accepted by the postprocessing functions; if the solver returns more than this value, low-scoring chain pairs are removed so that only this number of chain pairs are processed
-      * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
-    * Plot-specific postprocessing settings
       * `'fs'`: (default: 18): font size, where applicable
       * `'linewidth'`: (default: 5): line width, where applicable
       * `'fdr_plot'`: (default: 0.01): line plotted on auROC plot representing a specific FDR
@@ -47,6 +42,25 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'xlim'`: (default: False): specify plot xlim boundaries or allow auto-adjust for frequency estimation plot
       * `'ylim'`: (default: False): specify plot ylim boundaries or allow auto-adjust for frequency estimation plot
 
+    * Plot-specific postprocessing settings (overrides general plotting settings)
+      * `'plot_auroc_options'`: {
+          * `'fs'` (default `18`)
+          * `'linewidth'` (default `5`)
+          * `'figsize'` (default `(8,7)`)
+          * `'fdr_plot'` (default `0.01`): TODO
+      * `'plot_comparison_options'`: {
+          * `'pos_color'` (default `'black'`)
+          * `'mixed1_color'` (default `'green'`)
+          * `'mixed2_color'` (default `'#FFD870'`)
+          * `'neg_color'` (default `'white'`)
+          * `'analysis'` (default `('MAD-HYPE', 'ALPHABETR')`)
+      * `'plot_frequency_estimation_options'`: TODO
+      * `'plot_repertoire_options'`: TODO
+
+    * Other postprocessing settings
+      * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
+      * `'max_pairs'`: (default: 100000): maximum number of chain pairs accepted by the postprocessing functions; if the solver returns more than this value, low-scoring chain pairs are removed so that only this number of chain pairs are processed
+      * `'reference'`: (default: False): flag to handle experimental data in which patient references are available, as seen in Howie et al, 2015.
 
     * Miscellaneous
       * `'silent'` (default: `False`): suppress messages to stdout
