@@ -24,38 +24,36 @@ This module lists the options available to the MAD-HYPE and ALPHABETR solver fun
       * `'plot_frequency_estimation'`: (default: False): allows creation of clonal frequency estimation plot if True or a dictionary of keyword arguments
     * Plotting postprocessing settings
       * `'title'`: (default: True): allows display of title on plot
-      * `'legend'`: (default: True): allows display of legend on plot
       * `'save'`: (default: False): allows save of each plotted figure
       * `'savename'`: (default: img_{}.png): controls save filename, if "{}" are present in str, these characters will be auto-populated with the lowest integer that produces a unique filename
       * `'ax'`: (default: None): a handle for a specific matplotlib.axes object to be plotted on  
       * `'fig'`: (default: None): a handle for a specific matplotlib.figure object to be plotted on 
       * `'figsize'`: (default: (8,6)): a tuple declaring figure width and height
       * `'fs'`: (default: 18): font size, where applicable
-      * `'linewidth'`: (default: 5): line width, where applicable
-      * `'fdr_plot'`: (default: 0.01): line plotted on auROC plot representing a specific FDR
-      * `'pos_color'`: (default: 'black'): color of correct clonal matches on comparison & repertoire plot
-      * `'mixed1_color'`: (default: 'black'): color of correct clonal matches by only first method on comparison plot
-      * `'mixed2_color'`: (default: 'black'): color of correct clonal matches by only second method on comparison plot
-      * `'neg_color'`: (default: 'white'): color of incorrect clonal matches on comparison & repertoire plot
-      * `'analysis'`: (default: ('MAD-HYPE','ALPHABETR')): labels of each method used in comparison plot
-      * `'colorbar'`: (default: True): allows colorbar display for frequency estimation plot
-      * `'xlim'`: (default: False): specify plot xlim boundaries or allow auto-adjust for frequency estimation plot
-      * `'ylim'`: (default: False): specify plot ylim boundaries or allow auto-adjust for frequency estimation plot
-
     * Plot-specific postprocessing settings (overrides general plotting settings)
-      * `'plot_auroc_options'`: {
-          * `'fs'` (default `18`)
-          * `'linewidth'` (default `5`)
-          * `'figsize'` (default `(8,7)`)
-          * `'fdr_plot'` (default `0.01`): TODO
-      * `'plot_comparison_options'`: {
-          * `'pos_color'` (default `'black'`)
-          * `'mixed1_color'` (default `'green'`)
-          * `'mixed2_color'` (default `'#FFD870'`)
-          * `'neg_color'` (default `'white'`)
-          * `'analysis'` (default `('MAD-HYPE', 'ALPHABETR')`)
-      * `'plot_frequency_estimation_options'`: TODO
-      * `'plot_repertoire_options'`: TODO
+      * `'plot_auroc_options'`: `dict` of plot-specific options for `postprocessing.plot_auroc()`
+          * `'linewidth'` (default `5`): line width of ROC curve
+          * `'figsize'` (default `(8,7)`): a tuple declaring figure width and height
+          * `'fdr_plot'` (default `0.01`): FDR line to plot on the ROC plot
+      * `'plot_comparison_options'`: `dict` of plot-specific options for `postprocessing.plot_comparison()`
+          * `'figsize'` (default `(8,6)`): a tuple declaring figure width and height
+          * `'pos_color'` (default `'black'`): color of correct clonal matches
+          * `'mixed1_color'` (default `'green'`): color of correct clonal matches by only first analysis method
+          * `'mixed2_color'` (default `'#FFD870'`): color of correct clonal matches by only second analysis method
+          * `'neg_color'` (default `'white'`): color of incorrect clonal matches
+          * `'analysis'` (default `('MAD-HYPE', 'ALPHABETR')`): labels of each analysis method
+          * `'legend'` (default True): allows display of legend on plot
+      * `'plot_frequency_estimation_options'`: `dict` of plot-specific options for `postprocessing.plot_frequency_estimation()`
+          * `'linewidth'` (default `3`): line width of frame surrounding plot
+          * `'figsize'` (default `(6,6)`): tuple declaring figure width and height
+          * `'colorbar'` (default `False`): allows display of a colorbar
+          * `'xlim'` (default `False`): specify plot xlim boundaries (`False` allows auto-adjust)
+          * `'ylim'` (default `False`): specify plot ylim boundaries (`False` allows auto-adjust)
+      * `'plot_repertoire_options'`: `dict` of plot-specific options for `postprocessing.plot_repertoire()`
+          * `'figsize'` (default `(10,5)`): tuple declaring figure width and height
+          * `'pos_color'` (default `'black'`): color of correct clonal matches
+          * `'neg_color'` (default `'white'`): color of incorrect clonal matches
+          * `'legend'` (default `True`): allows display of legend on plot
 
     * Other postprocessing settings
       * `'fdr'`: (default: 0.01): false detection rate allowed when assigning predicting matches as true positives or true negatives
