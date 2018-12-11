@@ -15,9 +15,9 @@
 
 The options given to the four plotting functions `plot_auroc()`, `plot_repertoire()`, `plot_comparison()`, and `plot_frequency_estimation()` are determined as follows:
   1. General plotting options are taken from `defaults.general_options`.
-  1. Any plot-specific options in `defaults.general_options['plot_XXX_options']` override (1).
+  1. Any plot-specific options in `defaults.general_options['plot_XXX_options']` override (1), where XXX refers to the plot type.
   1. Any options given as keyword arguments override (1) and (2).
-  1. Any options given as the keyword argument `plot_XXX_options` override (1), (2), and (3).
+  1. Any options given as the keyword argument `plot_XXX_options` override (1), (2), and (3), where XXX refers to the plot type.
 
 ***
 
